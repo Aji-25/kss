@@ -1,0 +1,15 @@
+# Node.js dependencies
+node_modules/
+
+# Feedback data file (should not be tracked in git)
+feedbacks.json
+
+# Package manager lock file (optional, often ignored in learning/demo projects)
+package-lock.json
+
+# OS and editor files
+.DS_Store
+*.log
+*.swp
+.idea/
+.vscode/
