@@ -1,4 +1,10 @@
-/* General styles */
+/*
+  Feedback Board Website
+  style.css
+  This file makes the page look good. It centers the board, colors it, and styles the feedback cards.
+*/
+
+/* Set up the whole page's background and font for a modern clean look */
 body {
     background: #f5f6fa;
     font-family: 'Segoe UI', Arial, sans-serif;
@@ -7,7 +13,7 @@ body {
     min-height: 100vh;
 }
 
-/* Center the main container */
+/* The main white box in the middle */
 .container {
     max-width: 450px;
     margin: 50px auto;
@@ -17,11 +23,13 @@ body {
     box-shadow: 0 4px 28px rgba(0,0,0,0.13);
 }
 
+/* Headings are centered and spaced to look neat */
 h1, h2 {
     text-align: center;
     margin: 0 0 24px 0;
 }
 
+/* The feedback form uses column layout, with small vertical gaps */
 form {
     display: flex;
     flex-direction: column;
@@ -29,6 +37,7 @@ form {
     margin-bottom: 16px;
 }
 
+/* Inputs and textareas are softly colored with round corners */
 input[type="text"], textarea {
     border: 1px solid #d1d8e0;
     border-radius: 8px;
@@ -37,12 +46,12 @@ input[type="text"], textarea {
     background: #f9f9fd;
     transition: border 0.2s;
 }
-
 input[type="text"]:focus, textarea:focus {
     outline: none;
     border: 1.5px solid #4078c0;
 }
 
+/* The blue submit button */
 button[type="submit"] {
     background: #4078c0;
     color: #fff;
@@ -53,11 +62,11 @@ button[type="submit"] {
     cursor: pointer;
     transition: background 0.2s;
 }
-
 button[type="submit"]:hover {
     background: #305e99;
 }
 
+/* The red clear button */
 .clear-btn {
     display: block;
     width: 100%;
@@ -71,12 +80,11 @@ button[type="submit"]:hover {
     cursor: pointer;
     transition: background 0.2s;
 }
-
 .clear-btn:hover {
     background: #c82333;
 }
 
-
+/* All feedback entries stack vertically with space between them */
 #feedback-list {
     margin-top: 0;
     display: flex;
@@ -84,7 +92,7 @@ button[type="submit"]:hover {
     gap: 18px;
 }
 
-/* Feedback card styling */
+/* Each card shows one feedback. It is softly colored with shadow and a blue border on the left */
 .feedback-card {
     background: #f6faff;
     border-radius: 12px;
@@ -94,12 +102,14 @@ button[type="submit"]:hover {
     border-left: 4px solid #4078c0;
 }
 
+/* Name appears at top in bold */
 .feedback-name {
     font-weight: bold;
     color: #2a3950;
     margin-bottom: 7px;
 }
 
+/* Feedback text is below, slightly softer color */
 .feedback-text {
     color: #384968;
     margin: 0;

@@ -1,23 +1,35 @@
+<!--
+  Feedback Board Website
+  index.html
+  This is the main HTML file for the feedback board.
+  It loads the style and script, and shows the feedback form and all feedbacks.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>Feedback Board</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Link to our CSS file to style the page -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Main container that holds everything in the middle of the page -->
     <div class="container">
         <h1>Feedback Board</h1>
+        <!-- Feedback Form for user to enter their name and feedback message -->
         <form id="feedback-form" autocomplete="off">
             <input type="text" id="name" placeholder="Your name" maxlength="30" />
             <textarea id="feedback" placeholder="Your feedback" rows="4" maxlength="250"></textarea>
             <button type="submit">Submit</button>
         </form>
+        <!-- Button to clear all saved feedbacks -->
         <button id="clear-btn" class="clear-btn">Clear All Feedback</button>
+        <!-- Section that lists all previous feedbacks -->
         <h2>All Feedback</h2>
         <div id="feedback-list"></div>
     </div>
+    <!-- Link to our JavaScript file that makes the page interactive -->
     <script src="script.js"></script>
 </body>
 </html>
