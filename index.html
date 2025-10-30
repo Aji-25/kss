@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Board</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Feedback Board</h1>
+        <form id="feedback-form" autocomplete="off">
+            <input type="text" id="name" placeholder="Your name" maxlength="30" />
+            <textarea id="feedback" placeholder="Your feedback" rows="4" maxlength="250"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <button id="clear-btn" class="clear-btn">Clear All Feedback</button>
+        <h2>All Feedback</h2>
+        <div id="feedback-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
